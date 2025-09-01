@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ludo Squid</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="auth-container">
+    <div class="auth-box">
+      <h1 class="welcome-text">Play Ludo and Earn USDT</h1>
+      <div id="signup-section">
+        <h2>Sign Up</h2>
+        <input type="text" id="signup-username" placeholder="Username" />
+        <input type="email" id="signup-email" placeholder="Email" />
+        <input type="text" id="signup-phone" placeholder="Mpesa Phone" />
+        <input type="password" id="signup-password" placeholder="Password" />
+        <button onclick="signUp()">Sign Up</button>
+      </div>
+      <div id="login-section" style="display:none;">
+        <h2>Login</h2>
+        <input type="text" id="login-username" placeholder="Username" />
+        <input type="password" id="login-password" placeholder="Password" />
+        <button onclick="login()">Login</button>
+      </div>
+      <p id="toggle-auth">
+        Already have an account? <span onclick="toggleAuth()">Login here</span>
+      </p>
+    </div>
+  </div>
+
+  <div id="dashboard" style="display:none;">
+    <header>
+      <h1>Welcome, <span id="user-name"></span>!</h1>
+      <p class="announcement">✨ BE THE FIRST TO HIT 1050 POINTS AND WIN $1000 ✨</p>
+    </header>
+    <main>
+      <div class="grid">
+        <div class="tile" onclick="toggleProfile()">👤 Profile</div>
+        <div class="tile" onclick="toggleRanking()">🏆 Ranking</div>
+        <div class="tile" onclick="toggleInstructions()">📜 Instructions</div>
+        <div class="tile" onclick="togglePair()">🎮 Pair to Play</div>
+        <div class="tile" onclick="toggleWallet()">💰 Wallet</div>
+        <div class="tile" onclick="togglePoints()">🎲 Points</div>
+        <div class="tile" onclick="toggleDeposit()">💳 Deposit</div>
+        <div class="tile" onclick="toggleWithdraw()">🏦 Withdraw</div>
+      </div>
+      <div id="panels">
+        <div id="profile-panel" class="panel">
+          <h2>Your Profile</h2>
+          <p><strong>Username:</strong> <span id="profile-username"></span></p>
+          <p><strong>Email:</strong> <span id="profile-email"></span></p>
+          <p><strong>Mpesa Phone:</strong> <span id="profile-phone"></span></p>
+          <button onclick="logout()">Logout</button>
+        </div>
+        <div id="ranking-panel" class="panel">
+          <h2>Top Rankings</h2>
+          <ul id="ranking-list"></ul>
+        </div>
+        <div id="instructions-panel" class="panel">
+          <h2>Instructions</h2>
+          <ol>
+            <li>Note that the players are randomly paired.</li>
+            <li>The player that wins gets 95% of the total amount while 5% remains for site maintenance.</li>
+            <li>If a player quits halfway, he/she loses and the money/points go to the competitor.</li>
+            <li>In case of network issues, 20s is given to resolve; otherwise treated as quit.</li>
+            <li>Please use TRC20 for deposits/withdrawals.</li>
+            <li>For issues, contact admin or visit our help shop.</li>
+            <li>Ludo Squid is not liable for losses.</li>
+            <li>⚠️ Warning: Ludo is a game of chance and may lead to capital loss.</li>
+          </ol>
+        </div>
+        <div id="wallet-panel" class="panel"><h2>Wallet</h2><p>Balance: 0 USDT</p></div>
+        <div id="deposit-panel" class="panel"><h2>Deposit</h2><p>Send USDT to: <strong>TRC20 Address</strong></p></div>
+        <div id="withdraw-panel" class="panel"><h2>Withdraw</h2><p>Withdraw your earnings here.</p></div>
+        <div id="points-panel" class="panel"><h2>Your Points</h2><p id="points-value">0</p></div>
+      </div>
+    </main>
+    <footer>
+      <p>Links: YouTube | WhatsApp | Telegram</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f8f8f8;
+  color: #333;
+}
+header {
+  background: #6200ea;
+  color: #fff;
+  padding: 1em;
+  text-align: center;
+}
+.announcement {
+  font-size: 1.2em;
+  color: yellow;
+  animation: blink 1s infinite;
+}
+@keyframes blink {
+  50% {opacity: 0;}
+}
+.auth-box {
+  background: #fff;
+  padding: 2em;
+  margin: 5% auto;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.auth-box input, .auth-box button {
+  display: block;
+  margin: 0.5em 0;
+  width: 100%;
+  padding: 0.5em;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1em;
+  padding: 1em;
+}
+.tile {
+  background: #bb86fc;
+  color: #fff;
+  padding: 2em;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.tile:hover {
+  transform: scale(1.05);
+}
+.panel {
+  display: none;
+  padding: 1em;
+  background: #fff;
+  margin: 1em;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+footer {
+  background: #6200ea;
+  color: #fff;
+  padding: 1em;
+  text-align: center;
+}
